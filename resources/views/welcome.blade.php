@@ -480,48 +480,102 @@
                 style="font-family:'DM Sans',sans-serif; font-weight:300; font-size:0.78rem; letter-spacing:0.18em; color:#f97316; text-transform:uppercase; margin-bottom:0.5rem;">
                 ✦ &nbsp; What I've Built
             </p>
+
             <h2
                 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(2.2rem,5vw,3.5rem); letter-spacing:-0.02em; color:#111; margin-bottom:2.5rem;">
                 Projects
             </h2>
 
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-white rounded-xl shadow overflow-hidden">
-                    <img src="https://via.placeholder.com/400x200">
-                    <div class="p-4">
-                        <h3
-                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.15rem; color:#111;">
-                            Project 1</h3>
+
+                <!-- PROJECT 1: ICE CREAM BLISS -->
+                <div class="bg-white rounded-xl shadow overflow-hidden hover:-translate-y-2 transition duration-300">
+                    <img src="{{ asset('images/icecream-projek.jpg') }}" alt="Ice Cream Bliss"
+                        class="w-full h-64 object-cover">
+
+                    <div class="p-5">
                         <p
-                            style="font-family:'DM Sans',sans-serif; font-weight:300; font-size:0.85rem; color:#9ca3af;">
-                            Description</p>
-                        <a href="#"
-                            style="font-family:'DM Sans',sans-serif; font-weight:400; font-size:0.87rem; color:#f97316;">GitHub
-                            →</a>
+                            style="font-family:'DM Sans',sans-serif; font-size:0.72rem; letter-spacing:0.12em; color:#f97316; margin-bottom:0.5rem;">
+                            CODING PROJECT
+                        </p>
+
+                        <h3
+                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.35rem; color:#111;">
+                            Ice Cream Bliss
+                        </h3>
+
+                        <p
+                            style="font-family:'DM Sans',sans-serif; font-weight:300; font-size:0.85rem; color:#9ca3af; margin-top:0.5rem;">
+                            A creative website project dedicated to ice cream.
+                        </p>
+
+                        <a href="https://github.com/Kayienaa/icecream-bliss" target="_blank"
+                            rel="noopener noreferrer"
+                            style="display:inline-block; margin-top:1rem; font-family:'DM Sans',sans-serif; font-size:0.87rem; color:#f97316;">
+                            GitHub →
+                        </a>
                     </div>
                 </div>
 
-                <div class="bg-white rounded-xl shadow overflow-hidden">
-                    <img src="https://via.placeholder.com/400x200">
-                    <div class="p-4">
+                <!-- PROJECT 2: SITEFA -->
+                <div class="bg-white rounded-xl shadow overflow-hidden hover:-translate-y-2 transition duration-300">
+                    <img src="{{ asset('images/sitefa-projek.jpg') }}" alt="Sitefa Project"
+                        class="w-full h-64 object-cover">
+
+                    <div class="p-5">
+                        <p
+                            style="font-family:'DM Sans',sans-serif; font-size:0.72rem; letter-spacing:0.12em; color:#f97316; margin-bottom:0.5rem;">
+                            CODING PROJECT
+                        </p>
+
                         <h3
-                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.15rem; color:#111;">
-                            Project 2</h3>
+                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.35rem; color:#111;">
+                            SITEFA
+                        </h3>
+
+                        <p
+                            style="font-family:'DM Sans',sans-serif; font-weight:300; font-size:0.85rem; color:#9ca3af; margin-top:0.5rem;">
+                            A website project built with creativity and passion, Together with my team, we create a
+                            website that is not only visually appealing but also functional and user-friendly.
+                        </p>
+                        <a href="https://sitefa.smkn1bangsri.sch.id/" target="_blank" rel="noopener noreferrer"
+                            style="display:inline-block; margin-top:1rem; font-family:'DM Sans',sans-serif; font-size:0.87rem; color:#f97316;">
+                            Visit Website →
+                        </a>
                     </div>
                 </div>
 
-                <div class="bg-white rounded-xl shadow overflow-hidden">
-                    <img src="https://via.placeholder.com/400x200">
-                    <div class="p-4">
+                <!-- PROJECT 3: DASHBOARD KARIN -->
+                <div class="bg-white rounded-xl shadow overflow-hidden hover:-translate-y-2 transition duration-300">
+                    <img src="{{ asset('images/dashboardkarin-projek.jpg') }}" alt="Dashboard Karin"
+                        class="w-full h-64 object-cover">
+
+                    <div class="p-5">
+                        <p
+                            style="font-family:'DM Sans',sans-serif; font-size:0.72rem; letter-spacing:0.12em; color:#f97316; margin-bottom:0.5rem;">
+                            DESIGN PROJECT
+                        </p>
+
                         <h3
-                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.15rem; color:#111;">
-                            Project 3</h3>
+                            style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:1.35rem; color:#111;">
+                            Dashboard Karin
+                        </h3>
+
+                        <p
+                            style="font-family:'DM Sans',sans-serif; font-weight:300; font-size:0.85rem; color:#9ca3af; margin-top:0.5rem;">
+                            A UI/UX design exploration created in Figma.
+                        </p>
+                        <a href="https://www.figma.com/design/3Xd0HZTYcFNCAaVH5Sz3mi/DASHBOARD?node-id=0-1&t=YRGnAPoszSRjfkDB-1"
+                            target="_blank" rel="noopener noreferrer"
+                            style="display:inline-block; margin-top:1rem; font-family:'DM Sans',sans-serif; font-size:0.87rem; color:#f97316;">
+                            View on Figma →
+                        </a>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
-
 
     <!-- EDUCATION -->
     <section class="py-20 bg-white">
@@ -676,12 +730,12 @@
             },
             exp7: {
                 title: "PMR Wira Sandya Adhimukti",
-                content: "Isi pengalaman ke 7",
+                content: "Di SMP dulu aku ga pernah ikut yang namanya PMR, tapi di SMK ini aku diberikan amanah untuk menjadi seorang anggota PMR Wira Sandya Adhimukti. Disini aku belajar banyak sekali hal baru, dari sini aku belajar bagaimana cara menolong orang yang sedang kesusahan, dari sini aku belajar bagaimana cara menolong orang yang sedang sakit, dari sini aku belajar bagaimana cara menolong orang yang sedang mengalami kecelakaan, dan masih banyak lagi. Aku sangat bersyukur bisa menjadi bagian dari PMR Wira Sandya Adhimukti, aku sangat bersyukur bisa mendapatkan banyak sekali pengalaman yang sangat berharga disini.",
                 image: "{{ asset('images/exp7.jpg') }}"
             },
             exp8: {
                 title: "Pramuka SMKN 1 Bangsri",
-                content: "Isi pengalaman ke 8",
+                content: "Dari Pramuka aku banyak belajar. Dari Pramuka juga aku banyak mendapatkan pengalaman baru. Dari Pramuka aku banyak mendapatkan teman baru. Dari Pramuka aku banyak mendapatkan kenangan baru. Dari Pramuka aku banyak mendapatkan ilmu baru. Dari Pramuka aku banyak mendapatkan pengalaman yang sangat berharga. Aku sangat bersyukur bisa menjadi bagian dari Pramuka SMKN 1 Bangsri, aku sangat bersyukur bisa mendapatkan banyak sekali pengalaman yang sangat berharga disini.",
                 image: "{{ asset('images/exp8.jpg') }}"
             }
         };
